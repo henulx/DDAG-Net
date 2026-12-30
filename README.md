@@ -30,5 +30,4 @@ the three modules. These results demonstrate that integrating
 discriminative sparse representations, adaptive spatial dependency
 modeling, and spatial–spectral feature fusion improves
 classification performance and robustness when labeled samples
-are scarce. The code will be made available at https://github.com/
--classification/DDAG_Net.
+are scarce. The code will be made available at https://github.com/HSI-classification/DDAG_Net.
