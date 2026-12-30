@@ -1,5 +1,5 @@
 # DDAG-Net
-DDAG-Net JSTARS_2027
+Our work: DDAG-Net JSTARS_2027
 
 Hyperspectral image classification with limited labeled
 samples remains challenging because spatial dependencies
